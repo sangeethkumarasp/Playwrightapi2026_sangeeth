@@ -3,17 +3,13 @@
   "version": "1.0.0",
   "description": "Playwrightapi2026_sangeeth",
   "main": "index.js",
- "scripts": {
-  "test": "playwright test",
-
-  "test:qa": "set TEST_ENV=qa && playwright test",
-
-  "test:sit": "set TEST_ENV=sit && playwright test",
-
-  "test:uat": "set TEST_ENV=uat && playwright test",
-
-  "report": "playwright show-report"
-},
+  "scripts": {
+    "test": "playwright test",
+    "test:qa": "set TEST_ENV=qa && playwright test",
+    "test:sit": "set TEST_ENV=sit && playwright test",
+    "test:uat": "set TEST_ENV=uat && playwright test",
+    "report": "playwright show-report"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/sangeethkumarasp/Playwrightapi2026_sangeeth.git"
@@ -32,6 +28,7 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
+    "ajv": "^8.20.0",
     "dotenv": "^18.0.10"
   }
 }
